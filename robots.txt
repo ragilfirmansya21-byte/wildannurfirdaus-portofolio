@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Tambahkan baris Sitemap dengan URL absolut setelah domain produksi dipilih.

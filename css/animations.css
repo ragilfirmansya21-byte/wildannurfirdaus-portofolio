@@ -1,0 +1,27 @@
+@media (prefers-reduced-motion: no-preference) {
+  .button, .icon-button, .site-nav a, .social-item, .project-card, .filter-button {
+    transition: background-color .16s ease, border-color .16s ease, color .16s ease, box-shadow .16s ease;
+  }
+
+  .workspace.is-enhanced .profile-card { animation: enter .32s ease-out backwards; }
+  .workspace.is-enhanced .site-nav { animation: enter .28s ease-out .045s backwards; }
+  .panel.is-entering, .project-dialog[open] { animation: enter .25s ease-out backwards; }
+  .is-revealing:not(:focus-within) { animation: card-reveal .32s ease-out backwards; }
+
+  @keyframes enter {
+    from { opacity: .72; transform: translateY(.375rem); }
+  }
+
+  @keyframes card-reveal {
+    from { opacity: .8; transform: translateY(.3125rem); }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .project-card .project-visual img { transition: transform .24s ease-out; }
+  .project-card:hover .project-visual img { transform: scale(1.025); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

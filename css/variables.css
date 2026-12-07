@@ -1,0 +1,47 @@
+﻿:root {
+  color-scheme: light;
+  --background: #f0f3f7;
+  --surface: #fff;
+  --subtle: #f0f3f7;
+  --light-band: #f4f8f8;
+  --tile: #e0e7ef;
+  --tile-hover: #d5e0ec;
+  --border: #d9e1e9;
+  --strong-border: #8a95a2;
+  --text: #0b0c0e;
+  --muted: #555e69;
+  --accent: #ae350b;
+  --accent-bright: #ff9c1a;
+  --gradient: linear-gradient(105deg, #ff9c1a 0%, #ff660c 38%, #ed1c06 100%);
+  --active-gradient: linear-gradient(105deg, #bd5200, #c23500);
+  --active-text: #fff;
+  --warm: #ffead0;
+  --warm-strong: #ffe2bc;
+  --cool: #eff5fa;
+  --dialog-overlay: #1c253065;
+  --font: "Poppins", "Century Gothic", "Segoe UI", system-ui, sans-serif;
+  --logo-font: "Pacifico", "Segoe Script", "Brush Script MT", cursive;
+  --radius: .875rem;
+  --content-width: 104rem;
+  --gutter: clamp(1rem, 5vw, 6rem);
+  --panel-padding: clamp(1.25rem, 3.1vw, 3.5rem);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #171a20;
+  --surface: #222730;
+  --subtle: #2b323c;
+  --light-band: #292f37;
+  --tile: #35404d;
+  --tile-hover: #465363;
+  --border: #475362;
+  --strong-border: #a8b2bf;
+  --text: #f3f4f6;
+  --muted: #c2ccd7;
+  --accent: #ffae83;
+  --warm: #463126;
+  --warm-strong: #503628;
+  --cool: #303a46;
+  --dialog-overlay: #080b11b8;
+}

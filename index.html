@@ -1,0 +1,143 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Willdan Nurfirdaus | Public Health Portfolio</title>
+  <meta name="description" content="Public Health graduate from UHAMKA with internship experience in health administration and community health, plus quantitative research.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#f2f5f9">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Willdan Nurfirdaus | Public Health Portfolio">
+  <meta property="og:description" content="Public Health graduate from UHAMKA with internship experience in health administration and community health, plus quantitative research.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Willdan Nurfirdaus | Public Health Portfolio">
+  <meta name="twitter:description" content="Public Health graduate from UHAMKA with internship experience in health administration and community health, plus quantitative research.">
+  <!-- Add canonical, og:url, og:image and twitter:image before publishing. -->
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <script>
+    document.documentElement.classList.add('loading-portfolio');
+    document.addEventListener('DOMContentLoaded', () => document.documentElement.classList.remove('loading-portfolio'));
+  </script>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script type="application/ld+json" id="person-data">{"@context":"https://schema.org","@type":"Person","name":"Willdan Nurfirdaus","jobTitle":"Public Health Graduate"}</script>
+  <script defer src="data/portfolio.js"></script>
+  <script defer src="js/components.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header container" id="top">
+    <a class="wordmark" id="wordmark" href="#home" data-top>Public Health <span>Portfolio</span></a>
+    <button id="theme-toggle" class="icon-button theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden></button>
+  </header>
+
+  <div class="container workspace">
+    <aside class="profile-card" aria-label="Profile">
+      <figure class="portrait">
+        <div class="portrait-frame" id="portrait-frame"></div>
+      </figure>
+      <div class="profile-identity">
+        <p class="profile-name" id="profile-name">Willdan Nurfirdaus</p>
+        <p class="profile-role" id="profile-role">Public Health Graduate</p>
+        <p class="profile-specialization" id="profile-specialization">Health Administration and Policy (AKK)</p>
+      </div>
+      <div id="profile-socials" class="social-links" role="group" aria-label="Quick contact" hidden></div>
+      <div class="profile-details">
+        <ul class="profile-contact" id="profile-contact"></ul>
+        <div id="profile-cv"></div>
+      </div>
+    </aside>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="#home" aria-current="page"><span data-icon="home"></span>Home</a>
+      <a href="#resume"><span data-icon="file"></span>Resume</a>
+      <a href="#work"><span data-icon="briefcase"></span>Work</a>
+      <a href="#contact"><span data-icon="address"></span>Contact</a>
+    </nav>
+
+    <main id="main" tabindex="-1">
+      <noscript><p class="no-script">Enable JavaScript to see the portfolio content and open project details.</p></noscript>
+      <section id="home" class="panel" aria-labelledby="about-title" data-page>
+        <div>
+          <h1 class="page-title" id="about-title" tabindex="-1">About Me</h1>
+          <p class="lead prose" id="profile-description"></p>
+          <div class="bio prose" id="about-description" hidden></div>
+        </div>
+        <section id="services" class="section-block" aria-labelledby="services-title">
+          <h2 id="services-title">What I Do</h2>
+          <div class="detail-grid service-grid" id="service-list"></div>
+        </section>
+      </section>
+
+      <section id="resume" class="panel resume-panel" aria-labelledby="resume-title" data-page>
+        <h1 class="page-title" id="resume-title" tabindex="-1">Resume</h1>
+        <div class="resume-timeline">
+          <section aria-labelledby="education-title">
+            <h2 class="inline-icon" id="education-title"><span data-icon="education"></span>Education</h2>
+            <div id="education-list"></div>
+          </section>
+          <section class="section-block" aria-labelledby="experience-title">
+            <h2 class="inline-icon" id="experience-title"><span data-icon="briefcase"></span>Experience</h2>
+            <div id="work-list"></div>
+          </section>
+        </div>
+        <section id="organizations" class="section-block" aria-labelledby="organizations-title" hidden>
+          <h2 class="inline-icon" id="organizations-title"><span data-icon="users"></span>Organizational Experience</h2>
+          <div id="organizations-list"></div>
+        </section>
+        <div id="skills" class="detail-grid skills-section" hidden>
+          <section aria-labelledby="work-skills-title">
+            <h2 id="work-skills-title">Work Skills</h2>
+            <div id="technical-list"></div>
+          </section>
+          <section aria-labelledby="soft-skills-title">
+            <h2 id="soft-skills-title">Soft Skills</h2>
+            <div id="soft-list"></div>
+          </section>
+        </div>
+        <div id="credentials" class="detail-grid section-block" hidden>
+          <section id="certifications" aria-labelledby="certifications-title" hidden>
+            <h2 class="inline-icon" id="certifications-title"><span data-icon="award"></span>Certifications</h2>
+            <div id="certifications-list"></div>
+          </section>
+          <section id="achievements" aria-labelledby="achievements-title" hidden>
+            <h2 class="inline-icon" id="achievements-title"><span data-icon="trophy"></span>Achievements</h2>
+            <div id="achievements-list"></div>
+          </section>
+        </div>
+      </section>
+
+      <section id="work" class="panel work-panel" aria-labelledby="projects-title" data-page>
+        <h1 class="page-title" id="projects-title" tabindex="-1">Portfolio</h1>
+        <div class="filters" id="project-filters" role="group" aria-label="Filter projects" hidden></div>
+        <p id="project-count" class="visually-hidden" role="status"></p>
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+
+      <section id="contact" class="panel" aria-labelledby="contact-title" data-page>
+        <h1 class="page-title" id="contact-title" tabindex="-1">Let’s Connect</h1>
+        <p class="lead prose contact-intro" id="contact-intro"></p>
+        <ul class="contact-grid" id="contact-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="footer-year"></span> <span id="footer-name">Public Health Portfolio</span></p>
+    <a class="inline-icon footer-top" href="#top" data-top><span data-icon="up"></span>Back to top</a>
+  </footer>
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <h2 id="dialog-title">Project details</h2>
+      <button id="dialog-close" type="button" class="icon-button dialog-close" aria-label="Close project details" autofocus><span data-icon="close"></span></button>
+    </div>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
